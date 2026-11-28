@@ -166,15 +166,15 @@ rule MAL_Win64_WARDENStealer_Iquudio_Masquerade {
             1 of ($antivm_*)
         )
 }
+```
 
 ---
 
 ## 6. Repository Architecture
 
-`	ext
+```text
 WARDENStealer-Incident-Response/
 ├── .gitignore
-├── LICENSE
 ├── README.md
 ├── rules/
 │   └── warden_stealer.yar
@@ -189,7 +189,7 @@ WARDENStealer-Incident-Response/
     ├── 08_procmon_events.png
     ├── 09_procmon_event_properties.png
     └── 10_malwarebytes_eradication.png
-`
+```
 
 ---
 

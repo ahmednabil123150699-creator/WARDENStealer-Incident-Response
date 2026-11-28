@@ -1,0 +1,34 @@
+# Windows system files
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+$RECYCLE.BIN/
+
+# macOS system files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Editor & IDE configs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Memory dumps & VM artifacts
+*.dmp
+*.raw
+*.vmem
+*.vmdk
+*.ova
+*.ovf
+
+# Raw binaries safeguard (prevent accidental malware binary upload)
+*.exe
+*.dll
+*.sys
+*.bin
+*.iso
